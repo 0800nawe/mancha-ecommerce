@@ -1142,7 +1142,7 @@
         </div>
 
         <!-- COLUMNA DERECHA (FORMULARIO: Fluye en mobile / scroll interno en desktop) -->
-        <div id="configurador-formulario" class="w-full md:w-1/2 h-auto md:h-full overflow-visible md:overflow-y-auto px-5 py-8 md:px-12 md:py-12 flex flex-col justify-between space-y-6 bg-brand-cream">
+        <div id="configurador-formulario" class="w-full md:w-1/2 h-auto md:h-full overflow-visible md:overflow-y-auto px-5 py-8 md:px-12 md:py-5 flex flex-col justify-between space-y-5 md:space-y-3 bg-brand-cream">
           
           <!-- Encabezado de Producto -->
           <div>
@@ -1165,8 +1165,8 @@
             <div class="flex gap-3 w-fit select-none">
               
               <!-- Opción 1: 280G Clásico -->
-              <button type="button" id="btn-size-280" class="w-20 cursor-pointer text-center group focus:outline-none bg-transparent p-0 border-0 text-left">
-                <div id="size-box-280" class="relative w-20 h-20 aspect-square border-2 border-[#1C1917] transition-all">
+              <button type="button" id="btn-size-280" class="w-20 md:w-16 cursor-pointer text-center group focus:outline-none bg-transparent p-0 border-0 text-left">
+                <div id="size-box-280" class="relative w-20 h-20 md:w-16 md:h-16 aspect-square border-2 border-[#1C1917] transition-all">
                   <div id="size-check-280" class="absolute top-1 left-1 z-10 w-3.5 h-3.5 bg-brand-ochre text-[#1C1917] flex items-center justify-center text-[9px] font-black leading-none">
                     ✓
                   </div>
@@ -1179,8 +1179,8 @@
               </button>
 
               <!-- Opción 2: 400G XL -->
-              <button type="button" id="btn-size-400" class="w-20 cursor-pointer text-center group focus:outline-none bg-transparent p-0 border-0 text-left">
-                <div id="size-box-400" class="relative w-20 h-20 aspect-square border border-[#1C1917]/20 opacity-75 hover:opacity-100 transition-all">
+              <button type="button" id="btn-size-400" class="w-20 md:w-16 cursor-pointer text-center group focus:outline-none bg-transparent p-0 border-0 text-left">
+                <div id="size-box-400" class="relative w-20 h-20 md:w-16 md:h-16 aspect-square border border-[#1C1917]/20 opacity-75 hover:opacity-100 transition-all">
                   <div id="size-check-400" class="hidden absolute top-1 left-1 z-10 w-3.5 h-3.5 bg-brand-ochre text-[#1C1917] flex items-center justify-center text-[9px] font-black leading-none">
                     ✓
                   </div>
@@ -1210,27 +1210,27 @@
             <div class="grid grid-cols-4 gap-2.5 mt-2">
               
               <!-- Pack 5 -->
-              <button type="button" data-pack="5" class="pack-btn py-2.5 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] cursor-pointer">
+              <button type="button" data-pack="5" class="pack-btn py-2.5 md:py-2 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] md:min-h-[54px] cursor-pointer">
                 <span class="block font-montserrat font-extrabold text-base leading-none">5</span>
                 <span class="block text-[10px] uppercase opacity-80 mt-1 font-montserrat font-semibold tracking-wider">UNIDADES</span>
               </button>
 
               <!-- Pack 10 (Activo por defecto) -->
-              <button type="button" data-pack="10" class="pack-btn py-2.5 px-1.5 text-center rounded-none transition-colors duration-200 bg-[#3A4534] text-[#F9F1E6] border border-[#3A4534] flex flex-col items-center justify-center min-h-[64px] cursor-pointer">
+              <button type="button" data-pack="10" class="pack-btn py-2.5 md:py-2 px-1.5 text-center rounded-none transition-colors duration-200 bg-[#3A4534] text-[#F9F1E6] border border-[#3A4534] flex flex-col items-center justify-center min-h-[64px] md:min-h-[54px] cursor-pointer">
                 <span class="block font-montserrat font-extrabold text-base leading-none">10</span>
                 <span class="block text-[10px] uppercase opacity-80 mt-1 font-montserrat font-semibold tracking-wider">UNIDADES</span>
                 <span class="pack-badge inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded mt-1 bg-[#F9F1E6] text-[#3A4534]">5% OFF</span>
               </button>
 
               <!-- Pack 15 -->
-              <button type="button" data-pack="15" class="pack-btn py-2.5 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] cursor-pointer">
+              <button type="button" data-pack="15" class="pack-btn py-2.5 md:py-2 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] md:min-h-[54px] cursor-pointer">
                 <span class="block font-montserrat font-extrabold text-base leading-none">15</span>
                 <span class="block text-[10px] uppercase opacity-80 mt-1 font-montserrat font-semibold tracking-wider">UNIDADES</span>
                 <span class="pack-badge inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded mt-1 bg-stone-200 text-stone-500">10% OFF</span>
               </button>
 
               <!-- Pack 20 -->
-              <button type="button" data-pack="20" class="pack-btn py-2.5 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] cursor-pointer">
+              <button type="button" data-pack="20" class="pack-btn py-2.5 md:py-2 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] md:min-h-[54px] cursor-pointer">
                 <span class="block font-montserrat font-extrabold text-base leading-none">20</span>
                 <span class="block text-[10px] uppercase opacity-80 mt-1 font-montserrat font-semibold tracking-wider">UNIDADES</span>
                 <span class="pack-badge inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded mt-1 bg-stone-200 text-stone-500">15% OFF</span>
@@ -1248,7 +1248,7 @@
             <div class="border-t border-stone-200">
               
               <!-- Fila Pollo Cítrico -->
-              <div class="flex items-center justify-between py-2.5 border-b border-stone-200">
+              <div class="flex items-center justify-between py-2.5 md:py-1.5 border-b border-stone-200">
                 <div class="flex items-center gap-2">
                   <span class="font-montserrat font-bold text-sm text-[#1C1917] uppercase">
                     POLLO CÍTRICO
@@ -1257,15 +1257,15 @@
                 </div>
 
                 <!-- Estructura exacta para Pollo Cítrico -->
-                <div class="flex items-center bg-white rounded-full border border-stone-200 overflow-hidden h-10">
-                  <button id="btn-restar-pollo" class="w-10 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">-</button>
+                <div class="flex items-center bg-white rounded-full border border-stone-200 overflow-hidden h-10 md:h-8">
+                  <button id="btn-restar-pollo" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">-</button>
                   <span id="contador-pollo" class="text-sm font-bold text-[#1C1917] w-8 text-center h-full flex items-center justify-center">0</span>
-                  <button id="btn-sumar-pollo" class="w-10 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">+</button>
+                  <button id="btn-sumar-pollo" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">+</button>
                 </div>
               </div>
 
               <!-- Fila Pulled Pork -->
-              <div class="flex items-center justify-between py-2.5 border-b border-stone-200">
+              <div class="flex items-center justify-between py-2.5 md:py-1.5 border-b border-stone-200">
                 <div class="flex items-center gap-2">
                   <span class="font-montserrat font-bold text-sm text-[#1C1917] uppercase">
                     PULLED PORK
@@ -1274,10 +1274,25 @@
                 </div>
 
                 <!-- Estructura exacta para Pulled Pork -->
-                <div class="flex items-center bg-white rounded-full border border-stone-200 overflow-hidden h-10">
-                  <button id="btn-restar-pork" class="w-10 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">-</button>
+                <div class="flex items-center bg-white rounded-full border border-stone-200 overflow-hidden h-10 md:h-8">
+                  <button id="btn-restar-pork" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">-</button>
                   <span id="contador-pork" class="text-sm font-bold text-[#1C1917] w-8 text-center h-full flex items-center justify-center">0</span>
-                  <button id="btn-sumar-pork" class="w-10 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">+</button>
+                  <button id="btn-sumar-pork" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">+</button>
+                </div>
+              </div>
+
+              <!-- Fila Carne Braseada (solo 280g) -->
+              <div id="row-flavor-carne" class="flex items-center justify-between py-2.5 md:py-1.5 border-b border-stone-200">
+                <div class="flex items-center gap-2">
+                  <span class="font-montserrat font-bold text-sm text-[#1C1917] uppercase">
+                    CARNE BRASEADA
+                  </span>
+                  <span id="badge-agotado-carne" class="hidden text-[10px] font-black tracking-wider text-[#B5361D] bg-[#B5361D]/10 px-2 py-0.5 rounded-full uppercase">Agotado</span>
+                </div>
+                <div class="flex items-center bg-white rounded-full border border-stone-200 overflow-hidden h-10 md:h-8">
+                  <button id="btn-restar-carne" type="button" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">-</button>
+                  <span id="contador-carne" class="text-sm font-bold text-[#1C1917] w-8 text-center h-full flex items-center justify-center">0</span>
+                  <button id="btn-sumar-carne" type="button" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-100 font-bold transition-colors cursor-pointer">+</button>
                 </div>
               </div>
 
@@ -1287,11 +1302,11 @@
             <div class="mt-2">
               <h4 class="text-xs font-bold text-[#8A9681] tracking-widest uppercase mb-2">Adicionales (Opcional)</h4>
               <div class="flex flex-col gap-2">
-                <div class="flex items-center justify-between bg-white border border-stone-200 p-2 md:p-3 rounded-lg shadow-sm">
+                <div class="flex items-center justify-between bg-white border border-stone-200 p-2 md:p-2 rounded-lg shadow-sm">
                   
                   <!-- Info del Producto -->
                   <div class="flex items-center gap-4">
-                    <img src="Images/producto-boniatos.jpg" alt="Boniato McCain (500g)" loading="lazy" decoding="async" class="w-16 h-16 md:w-20 md:h-20 rounded-md object-cover">
+                    <img src="Images/producto-boniatos.jpg" alt="Boniato McCain (500g)" loading="lazy" decoding="async" class="w-16 h-16 md:w-12 md:h-12 rounded-md object-cover">
                     <div class="flex flex-col">
                       <div class="flex items-center gap-2">
                         <span class="font-bold text-[#1C1917] text-sm">Boniato McCain (500g)</span>
@@ -1301,10 +1316,10 @@
                     </div>
                   </div>
 
-                  <div class="flex items-center bg-white/50 rounded-full border border-stone-200 overflow-hidden h-10">
-                    <button id="btn-restar-boniato" type="button" class="w-10 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-200 font-bold transition-colors cursor-pointer">-</button>
+                  <div class="flex items-center bg-white/50 rounded-full border border-stone-200 overflow-hidden h-10 md:h-8">
+                    <button id="btn-restar-boniato" type="button" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-200 font-bold transition-colors cursor-pointer">-</button>
                     <span id="contador-boniato" class="text-sm font-bold text-[#1C1917] w-6 text-center bg-white h-full flex items-center justify-center">0</span>
-                    <button id="btn-sumar-boniato" type="button" class="w-10 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-200 font-bold transition-colors cursor-pointer">+</button>
+                    <button id="btn-sumar-boniato" type="button" class="w-10 md:w-8 h-full flex items-center justify-center text-stone-500 hover:text-[#1C1917] hover:bg-stone-200 font-bold transition-colors cursor-pointer">+</button>
                   </div>
 
                 </div>
@@ -1318,7 +1333,7 @@
             </div>
 
             <!-- Link sutil a tabla nutricional -->
-            <a href="#conoce-lo-que-comes" id="link-ver-tabla-nutricional" class="text-xs font-semibold text-[#D68844] hover:underline mt-3 block">
+            <a href="#conoce-lo-que-comes" id="link-ver-tabla-nutricional" class="text-xs font-semibold text-[#D68844] hover:underline mt-3 md:mt-1.5 block">
               Ver ingredientes y tabla nutricional
             </a>
           </div>
@@ -1330,7 +1345,7 @@
             </button>
 
             <!-- 4 Íconos de Línea Fina -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-3 border-t border-[#1C1917]/10 text-center">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-3 md:pt-2 border-t border-[#1C1917]/10 text-center">
               <div class="p-0.5">
                 <svg class="w-4 h-4 mx-auto mb-1 text-brand-ochre" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5a1.5 1.5 0 013 0v5m0 0V8a1.5 1.5 0 013 0v4.5" />
@@ -1703,8 +1718,11 @@
     // Función unificada para seleccionar tamaño, sincronizar el configurador y cambiar a vista productos
     function selectSizeAndOpen(size = '280g') {
       currentSize = size;
+      if (size === '400g') {
+        flavors.carne = 0;
+      }
       if (!currentPack) currentPack = 10;
-      if ((flavors.pollo + flavors.pulledPork) !== currentPack) {
+      if (getTotalFlavors() !== currentPack) {
         balanceFlavorsForPack(currentPack);
       }
       updateConfiguratorUI();
@@ -1930,7 +1948,8 @@
     let currentPack = 10;
     let flavors = {
       pollo: 5,
-      pulledPork: 5
+      pulledPork: 5,
+      carne: 0
     };
 
     // Persistencia y estado del Carrito
@@ -2104,10 +2123,14 @@
     const cartCountEl = document.getElementById('cart-count');
     const qtyPolloEl = document.getElementById('contador-pollo') || document.getElementById('qty-pollo');
     const qtyPulledEl = document.getElementById('contador-pork') || document.getElementById('qty-pulled');
+    const rowFlavorCarne = document.getElementById('row-flavor-carne');
+    const qtyCarneEl = document.getElementById('contador-carne');
     const btnMinusPollo = document.getElementById('btn-restar-pollo') || document.getElementById('btn-minus-pollo');
     const btnPlusPollo = document.getElementById('btn-sumar-pollo') || document.getElementById('btn-plus-pollo');
     const btnMinusPulled = document.getElementById('btn-restar-pork') || document.getElementById('btn-minus-pulled');
     const btnPlusPulled = document.getElementById('btn-sumar-pork') || document.getElementById('btn-plus-pulled');
+    const btnMinusCarne = document.getElementById('btn-restar-carne');
+    const btnPlusCarne = document.getElementById('btn-sumar-carne');
     const productMainTitle = document.getElementById('product-main-title');
 
     // =========================================================================
@@ -2125,6 +2148,9 @@
       }
       if (sku === 'pork280') {
         return burritoPacks.filter(it => it.size === '280g').reduce((sum, it) => sum + ((it.pulledPork || 0) * (it.quantity || 1)), 0);
+      }
+      if (sku === 'carne280') {
+        return burritoPacks.filter(it => it.size === '280g').reduce((sum, it) => sum + ((it.carne || 0) * (it.quantity || 1)), 0);
       }
       if (sku === 'pollo400') {
         return burritoPacks.filter(it => it.size === '400g').reduce((sum, it) => sum + ((it.pollo || 0) * (it.quantity || 1)), 0);
@@ -2171,6 +2197,7 @@
           stockActual = {
             pollo280: Math.max(0, parseInt(data.pollo280, 10) || 0),
             pork280: Math.max(0, parseInt(data.pork280, 10) || 0),
+            carne280: Math.max(0, parseInt(data.carne280, 10) || 0),
             pollo400: Math.max(0, parseInt(data.pollo400, 10) || 0),
             pork400: Math.max(0, parseInt(data.pork400, 10) || 0),
             boniatos: Math.max(0, parseInt(data.boniatos, 10) || 0)
@@ -2189,17 +2216,32 @@
       return '$' + amount.toLocaleString('es-AR');
     }
 
+    function getTotalFlavors() {
+      return flavors.pollo + flavors.pulledPork + (currentSize === '280g' ? flavors.carne : 0);
+    }
+
     // Actualiza precios, textos y estados reactivos del configurador con lectura de stock
     function updateConfiguratorUI() {
       const packData = PRODUCT_DATA[currentSize].packs[currentPack];
-      const totalFlavors = flavors.pollo + flavors.pulledPork;
 
       // Lectura de stock para el tamaño actual
       const skuPollo = currentSize === '280g' ? 'pollo280' : 'pollo400';
       const skuPork = currentSize === '280g' ? 'pork280' : 'pork400';
       const stockMaxPollo = stockActual ? Math.max(0, (stockActual[skuPollo] || 0) - getCartCountForSku(skuPollo)) : 999;
       const stockMaxPork = stockActual ? Math.max(0, (stockActual[skuPork] || 0) - getCartCountForSku(skuPork)) : 999;
-      const totalStockSize = stockMaxPollo + stockMaxPork;
+      const stockMaxCarne = currentSize === '280g'
+        ? (stockActual ? Math.max(0, (stockActual.carne280 || 0) - getCartCountForSku('carne280')) : 999)
+        : 0;
+
+      if (currentSize === '400g') {
+        flavors.carne = 0;
+        if (rowFlavorCarne) rowFlavorCarne.classList.add('hidden');
+      } else {
+        if (rowFlavorCarne) rowFlavorCarne.classList.remove('hidden');
+      }
+
+      const totalFlavors = getTotalFlavors();
+      const totalStockSize = stockMaxPollo + stockMaxPork + (currentSize === '280g' ? stockMaxCarne : 0);
 
       // Precio unitario
       if (unitPriceLabel) {
@@ -2216,22 +2258,22 @@
       // Estados de Tamaño (Card 1 vs Card 2)
       if (currentSize === '280g') {
         if (sizeBox280) {
-          sizeBox280.className = 'relative w-20 h-20 aspect-square border-2 border-[#1C1917] transition-all';
+          sizeBox280.className = 'relative w-20 h-20 md:w-16 md:h-16 aspect-square border-2 border-[#1C1917] transition-all';
         }
         if (sizeCheck280) sizeCheck280.classList.remove('hidden');
 
         if (sizeBox400) {
-          sizeBox400.className = 'relative w-20 h-20 aspect-square border border-[#1C1917]/20 opacity-75 hover:opacity-100 transition-all';
+          sizeBox400.className = 'relative w-20 h-20 md:w-16 md:h-16 aspect-square border border-[#1C1917]/20 opacity-75 hover:opacity-100 transition-all';
         }
         if (sizeCheck400) sizeCheck400.classList.add('hidden');
       } else {
         if (sizeBox280) {
-          sizeBox280.className = 'relative w-20 h-20 aspect-square border border-[#1C1917]/20 opacity-75 hover:opacity-100 transition-all';
+          sizeBox280.className = 'relative w-20 h-20 md:w-16 md:h-16 aspect-square border border-[#1C1917]/20 opacity-75 hover:opacity-100 transition-all';
         }
         if (sizeCheck280) sizeCheck280.classList.add('hidden');
 
         if (sizeBox400) {
-          sizeBox400.className = 'relative w-20 h-20 aspect-square border-2 border-[#1C1917] transition-all';
+          sizeBox400.className = 'relative w-20 h-20 md:w-16 md:h-16 aspect-square border-2 border-[#1C1917] transition-all';
         }
         if (sizeCheck400) sizeCheck400.classList.remove('hidden');
       }
@@ -2249,12 +2291,12 @@
         const badgeEl = btn.querySelector('.pack-badge');
 
         if (isCurrent) {
-          btn.className = 'pack-btn py-2.5 px-1.5 text-center rounded-none transition-colors duration-200 bg-[#3A4534] text-[#F9F1E6] border border-[#3A4534] flex flex-col items-center justify-center min-h-[64px] cursor-pointer';
+          btn.className = 'pack-btn py-2.5 md:py-2 px-1.5 text-center rounded-none transition-colors duration-200 bg-[#3A4534] text-[#F9F1E6] border border-[#3A4534] flex flex-col items-center justify-center min-h-[64px] md:min-h-[54px] cursor-pointer';
           if (badgeEl) {
             badgeEl.className = 'pack-badge inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded mt-1 bg-[#F9F1E6] text-[#3A4534]';
           }
         } else {
-          btn.className = 'pack-btn py-2.5 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] cursor-pointer';
+          btn.className = 'pack-btn py-2.5 md:py-2 px-1.5 text-center rounded-none transition-colors duration-200 bg-transparent text-[#1C1917] border border-[#1C1917]/30 hover:border-[#1C1917] flex flex-col items-center justify-center min-h-[64px] md:min-h-[54px] cursor-pointer';
           if (badgeEl) {
             badgeEl.className = 'pack-badge inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded mt-1 bg-stone-200 text-stone-500';
           }
@@ -2271,10 +2313,12 @@
       // Cantidades de sabores
       if (qtyPolloEl) qtyPolloEl.textContent = flavors.pollo;
       if (qtyPulledEl) qtyPulledEl.textContent = flavors.pulledPork;
+      if (currentSize === '280g' && qtyCarneEl) qtyCarneEl.textContent = flavors.carne;
 
       // Badges de Agotado
       const badgeAgotadoPollo = document.getElementById('badge-agotado-pollo');
       const badgeAgotadoPork = document.getElementById('badge-agotado-pork');
+      const badgeAgotadoCarne = document.getElementById('badge-agotado-carne');
       if (badgeAgotadoPollo) {
         if (stockActual && stockMaxPollo <= 0) badgeAgotadoPollo.classList.remove('hidden');
         else badgeAgotadoPollo.classList.add('hidden');
@@ -2283,6 +2327,10 @@
         if (stockActual && stockMaxPork <= 0) badgeAgotadoPork.classList.remove('hidden');
         else badgeAgotadoPork.classList.add('hidden');
       }
+      if (badgeAgotadoCarne && currentSize === '280g') {
+        if (stockActual && stockMaxCarne <= 0) badgeAgotadoCarne.classList.remove('hidden');
+        else badgeAgotadoCarne.classList.add('hidden');
+      }
 
       // Bloqueo y UX de botones [+] y [-] de sabores
       setBtnDisabled(btnPlusPollo, flavors.pollo >= stockMaxPollo);
@@ -2290,6 +2338,11 @@
 
       setBtnDisabled(btnPlusPulled, flavors.pulledPork >= stockMaxPork);
       setBtnDisabled(btnMinusPulled, flavors.pulledPork <= 0);
+
+      if (currentSize === '280g') {
+        setBtnDisabled(btnPlusCarne, flavors.carne >= stockMaxCarne);
+        setBtnDisabled(btnMinusCarne, flavors.carne <= 0);
+      }
 
       // Boniato: Control de stock y botones
       const contadorBoniatoEl = document.getElementById('contador-boniato');
@@ -2335,7 +2388,35 @@
       const skuPork = currentSize === '280g' ? 'pork280' : 'pork400';
       const stockMaxPollo = stockActual ? Math.max(0, (stockActual[skuPollo] || 0) - getCartCountForSku(skuPollo)) : 999;
       const stockMaxPork = stockActual ? Math.max(0, (stockActual[skuPork] || 0) - getCartCountForSku(skuPork)) : 999;
+      const stockMaxCarne = currentSize === '280g'
+        ? (stockActual ? Math.max(0, (stockActual.carne280 || 0) - getCartCountForSku('carne280')) : 999)
+        : 0;
 
+      if (currentSize === '280g' && stockMaxCarne > 0) {
+        const idealPollo = Math.ceil(pack / 3);
+        const idealPork = Math.floor((pack - idealPollo) / 2);
+        const idealCarne = pack - idealPollo - idealPork;
+
+        let pollo = Math.min(idealPollo, stockMaxPollo);
+        let pork = Math.min(idealPork, stockMaxPork);
+        let carne = Math.min(idealCarne, stockMaxCarne);
+
+        const maxes = { pollo: stockMaxPollo, pork: stockMaxPork, carne: stockMaxCarne };
+        const counts = { pollo, pork, carne };
+        ['pollo', 'pork', 'carne'].forEach(k => {
+          const total = counts.pollo + counts.pork + counts.carne;
+          if (total < pack && counts[k] < maxes[k]) {
+            counts[k] += Math.min(pack - total, maxes[k] - counts[k]);
+          }
+        });
+
+        flavors.pollo = counts.pollo;
+        flavors.pulledPork = counts.pork;
+        flavors.carne = counts.carne;
+        return;
+      }
+
+      flavors.carne = 0;
       let idealPollo = Math.ceil(pack / 2);
       let idealPork = pack - idealPollo;
       if (pack === 5) { idealPollo = 3; idealPork = 2; }
@@ -2412,21 +2493,41 @@
     });
 
     // Eventos de botones [+] y [-] de Sabores con bloqueo por stock
-    if (btnPlusPollo) {
-      btnPlusPollo.addEventListener('click', () => {
-        const skuPollo = currentSize === '280g' ? 'pollo280' : 'pollo400';
-        const stockMaxPollo = stockActual ? Math.max(0, (stockActual[skuPollo] || 0) - getCartCountForSku(skuPollo)) : 999;
-        if (flavors.pollo >= stockMaxPollo) return;
-
-        const total = flavors.pollo + flavors.pulledPork;
-        if (total < currentPack) {
-          flavors.pollo++;
-        } else if (total === currentPack && flavors.pulledPork > 0) {
-          flavors.pollo++;
-          flavors.pulledPork--;
+    function decrementLargestOtherFlavor(excludeKey) {
+      const candidates = ['pollo', 'pulledPork'];
+      if (currentSize === '280g') candidates.push('carne');
+      let bestKey = null;
+      let bestVal = 0;
+      candidates.forEach(k => {
+        if (k !== excludeKey && flavors[k] > bestVal) {
+          bestVal = flavors[k];
+          bestKey = k;
         }
-        updateConfiguratorUI();
       });
+      if (bestKey) {
+        flavors[bestKey]--;
+        return true;
+      }
+      return false;
+    }
+
+    function handlePlusFlavor(key, sku280, sku400) {
+      if (key === 'carne' && currentSize !== '280g') return;
+      const sku = currentSize === '280g' ? sku280 : sku400;
+      const stockMax = stockActual ? Math.max(0, (stockActual[sku] || 0) - getCartCountForSku(sku)) : 999;
+      if (flavors[key] >= stockMax) return;
+
+      const total = getTotalFlavors();
+      if (total < currentPack) {
+        flavors[key]++;
+      } else if (total === currentPack && decrementLargestOtherFlavor(key)) {
+        flavors[key]++;
+      }
+      updateConfiguratorUI();
+    }
+
+    if (btnPlusPollo) {
+      btnPlusPollo.addEventListener('click', () => handlePlusFlavor('pollo', 'pollo280', 'pollo400'));
     }
 
     if (btnMinusPollo) {
@@ -2439,26 +2540,26 @@
     }
 
     if (btnPlusPulled) {
-      btnPlusPulled.addEventListener('click', () => {
-        const skuPork = currentSize === '280g' ? 'pork280' : 'pork400';
-        const stockMaxPork = stockActual ? Math.max(0, (stockActual[skuPork] || 0) - getCartCountForSku(skuPork)) : 999;
-        if (flavors.pulledPork >= stockMaxPork) return;
-
-        const total = flavors.pollo + flavors.pulledPork;
-        if (total < currentPack) {
-          flavors.pulledPork++;
-        } else if (total === currentPack && flavors.pollo > 0) {
-          flavors.pulledPork++;
-          flavors.pollo--;
-        }
-        updateConfiguratorUI();
-      });
+      btnPlusPulled.addEventListener('click', () => handlePlusFlavor('pulledPork', 'pork280', 'pork400'));
     }
 
     if (btnMinusPulled) {
       btnMinusPulled.addEventListener('click', () => {
         if (flavors.pulledPork > 0) {
           flavors.pulledPork--;
+          updateConfiguratorUI();
+        }
+      });
+    }
+
+    if (btnPlusCarne) {
+      btnPlusCarne.addEventListener('click', () => handlePlusFlavor('carne', 'carne280', 'carne280'));
+    }
+
+    if (btnMinusCarne) {
+      btnMinusCarne.addEventListener('click', () => {
+        if (flavors.carne > 0) {
+          flavors.carne--;
           updateConfiguratorUI();
         }
       });
@@ -2871,6 +2972,11 @@
           const hasDiscount = packOrigPrice > packPromoPrice;
           const discountPct = hasDiscount ? Math.round(((packOrigPrice - packPromoPrice) / packOrigPrice) * 100) : 0;
 
+          const saboresArr = [];
+          if ((item.pollo || 0) > 0) saboresArr.push(`${item.pollo}x Pollo Cítrico`);
+          if ((item.pulledPork || 0) > 0) saboresArr.push(`${item.pulledPork}x Pulled Pork`);
+          if ((item.carne || 0) > 0) saboresArr.push(`${item.carne}x Carne Braseada`);
+
           return `
           <div class="flex items-start gap-3.5 py-4 border-b border-[#1C1917]/10">
             <img src="${item.size === '280g' ? 'Images/producto-burrito-280g.png' : 'Images/producto-burrote-400g.png'}" alt="${item.sizeName}" loading="lazy" decoding="async" class="w-16 h-16 object-cover rounded-none border border-[#1C1917]/10 shrink-0">
@@ -2878,8 +2984,8 @@
               <div class="font-montserrat font-extrabold text-xs uppercase tracking-tight text-[#1C1917]">
                 ${item.packLabel.toUpperCase()} · ${item.size === '280g' ? 'BURRITO 280G' : 'BURROTE 400G'}
               </div>
-              <div class="font-poppins text-xs text-[#1C1917]/70 mt-0.5">
-                ${item.pollo}x Pollo Cítrico · ${item.pulledPork}x Pulled Pork
+              <div class="font-poppins text-xs text-[#1C1917]/70 mt-0.5 leading-snug">
+                ${saboresArr.join('<br>')}
               </div>
 
               <!-- Selector de Cantidad interactivo -->
@@ -2986,7 +3092,7 @@
     // Agregar al Carrito desde el Configurador
     btnAddCart.addEventListener('click', () => {
       // A) Validar que los sabores de burritos sumen la cantidad correcta del pack
-      const totalFlavors = flavors.pollo + flavors.pulledPork;
+      const totalFlavors = getTotalFlavors();
       if (totalFlavors !== currentPack) {
         alert(`Debes seleccionar exactamente ${currentPack} unidades en total.`);
         return;
@@ -2997,13 +3103,15 @@
       const unitBase = currentSize === '280g' ? 7500 : 8500;
       const burritoOriginalPrice = currentPack * unitBase;
       const burritoPromoPrice = packData.total;
+      const carneVal = currentSize === '280g' ? flavors.carne : 0;
 
       const existingBurrito = cart.find(it => 
         (!it.type || it.type === 'burrito') &&
         it.size === currentSize &&
         it.pack === currentPack &&
         it.pollo === flavors.pollo &&
-        it.pulledPork === flavors.pulledPork
+        it.pulledPork === flavors.pulledPork &&
+        (it.carne || 0) === carneVal
       );
 
       if (existingBurrito) {
@@ -3019,6 +3127,7 @@
           packLabel: `Pack x${currentPack}`,
           pollo: flavors.pollo,
           pulledPork: flavors.pulledPork,
+          carne: carneVal,
           burritoOriginalPrice: burritoOriginalPrice,
           burritoPromoPrice: burritoPromoPrice,
           quantity: 1,
@@ -3062,8 +3171,10 @@
       // E) RESETEAR el formulario: volver los contadores de sabores y boniatos a 0
       flavors.pollo = 0;
       flavors.pulledPork = 0;
+      flavors.carne = 0;
       if (qtyPolloEl) qtyPolloEl.textContent = '0';
       if (qtyPulledEl) qtyPulledEl.textContent = '0';
+      if (qtyCarneEl) qtyCarneEl.textContent = '0';
       if (contadorBoniatoEl) {
         contadorBoniatoEl.textContent = '0';
       }
@@ -3132,6 +3243,7 @@
         const sabores = [];
         if (opp.totalPollo > 0) sabores.push(opp.totalPollo + 'x Pollo Cítrico');
         if (opp.totalPork > 0) sabores.push(opp.totalPork + 'x Pulled Pork');
+        if ((opp.totalCarne || 0) > 0) sabores.push(opp.totalCarne + 'x Carne Braseada');
         els.sabores.textContent = sabores.join(' · ') || 'Sabores combinados';
       }
       if (els.precioViejo) {
@@ -3172,6 +3284,7 @@
             take: take,
             polloPerUnit: parseInt(it.pollo, 10) || 0,
             pulledPorkPerUnit: parseInt(it.pulledPork, 10) || 0,
+            carnePerUnit: parseInt(it.carne, 10) || 0,
             unitPrice: unitPromoPrice
           });
 
@@ -3230,6 +3343,7 @@
 
       const totalPollo = consumedUnits.reduce((sum, u) => sum + ((u.polloPerUnit || 0) * (u.take || 0)), 0);
       const totalPork = consumedUnits.reduce((sum, u) => sum + ((u.pulledPorkPerUnit || 0) * (u.take || 0)), 0);
+      const totalCarne = consumedUnits.reduce((sum, u) => sum + ((u.carnePerUnit || 0) * (u.take || 0)), 0);
       const precioViejo = consumedUnits.reduce((sum, u) => sum + ((u.unitPrice || 0) * (u.take || 0)), 0);
 
       if (!PRODUCT_DATA[size] || !PRODUCT_DATA[size].packs || !PRODUCT_DATA[size].packs[targetPack]) {
@@ -3247,6 +3361,7 @@
         consumedUnits,
         totalPollo,
         totalPork,
+        totalCarne,
         precioViejo,
         precioNuevo,
         ahorro
@@ -3264,7 +3379,7 @@
 
     function aplicarUpgradeUpSell(opp) {
       if (!opp) return;
-      const { size, targetPack, consumedUnits, totalPollo, totalPork } = opp;
+      const { size, targetPack, consumedUnits, totalPollo, totalPork, totalCarne } = opp;
 
       // Descontar unidades consumidas o eliminar los items viejos
       consumedUnits.forEach(u => {
@@ -3296,6 +3411,7 @@
         packLabel: 'Pack x' + targetPack,
         pollo: totalPollo,
         pulledPork: totalPork,
+        carne: totalCarne || 0,
         burritoOriginalPrice: burritoOriginalPrice,
         burritoPromoPrice: burritoPromoPrice,
         quantity: 1,
@@ -3380,6 +3496,10 @@
         .filter(it => it.size === '280g')
         .reduce((sum, it) => sum + ((it.pulledPork || 0) * (it.quantity || 1)), 0);
 
+      const carne280 = burritoPacks
+        .filter(it => it.size === '280g')
+        .reduce((sum, it) => sum + ((it.carne || 0) * (it.quantity || 1)), 0);
+
       const pollo400 = burritoPacks
         .filter(it => it.size === '400g')
         .reduce((sum, it) => sum + ((it.pollo || 0) * (it.quantity || 1)), 0);
@@ -3407,8 +3527,10 @@
         detallesPacks: detallesPacks,
         pollo280: pollo280,
         pork280: pork280,
+        carne280: carne280,
         pollo400: pollo400,
         pork400: pork400,
+        carne400: 0,
         boniatos: totalBoniatoQty,
         envio: shippingInfo.costo,
         total: totalFinal,
@@ -3446,6 +3568,7 @@
         const sabores = [];
         if (item.pollo > 0) sabores.push(`${item.pollo}x Pollo Cítrico`);
         if (item.pulledPork > 0) sabores.push(`${item.pulledPork}x Pulled Pork`);
+        if ((item.carne || 0) > 0) sabores.push(`${item.carne}x Carne Braseada`);
         const saboresTexto = sabores.length > 0 ? sabores.join(', ') : 'Surtido';
 
         return `• ${cantidad}x ${nombrePack} — $${precioTotalPack.toLocaleString('es-AR')}\n  (${saboresTexto})`;
