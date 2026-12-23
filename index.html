@@ -2380,6 +2380,13 @@
           btnAddCart.className = 'w-full py-3.5 bg-stone-300 text-stone-600 font-montserrat font-extrabold text-xs uppercase tracking-widest rounded-none border border-stone-300 cursor-not-allowed';
         }
       }
+
+      if (TIENDA_PAUSADA_FIESTAS === true && btnAddCart) {
+        btnAddCart.disabled = true;
+        btnAddCart.classList.remove('cursor-pointer');
+        btnAddCart.classList.add('opacity-60', 'cursor-not-allowed');
+        btnAddCart.textContent = 'PEDIDOS PAUSADOS HASTA EL 1/1';
+      }
     }
 
     // Auto-repartir sabores equitativamente según el pack respetando el stock disponible
@@ -2607,6 +2614,7 @@
     // -------------------------------------------------------------------------
     // CONTROLADOR DEL DRAWER DEL CARRITO & CHECKOUT WHATSAPP (2 PASOS)
     // -------------------------------------------------------------------------
+    const TIENDA_PAUSADA_FIESTAS = true;
     const NUMERO_WHATSAPP = "5491155264989";
 
     const cartBackdrop = document.getElementById('cart-backdrop');
@@ -3091,6 +3099,7 @@
 
     // Agregar al Carrito desde el Configurador
     btnAddCart.addEventListener('click', () => {
+      if (TIENDA_PAUSADA_FIESTAS) return;
       // A) Validar que los sabores de burritos sumen la cantidad correcta del pack
       const totalFlavors = getTotalFlavors();
       if (totalFlavors !== currentPack) {
@@ -3731,6 +3740,22 @@
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden) cargarStockEnVivo();
     });
+
+    // Cierre del modal de fiestas
+    document.addEventListener('DOMContentLoaded', () => {
+      const modalFiestas = document.getElementById('modal-fiestas');
+      const btnCerrarFiestas = document.getElementById('btn-cerrar-fiestas');
+      if (btnCerrarFiestas && modalFiestas) {
+        btnCerrarFiestas.addEventListener('click', () => {
+          modalFiestas.classList.add('hidden');
+        });
+        modalFiestas.addEventListener('click', (e) => {
+          if (e.target === modalFiestas) {
+            modalFiestas.classList.add('hidden');
+          }
+        });
+      }
+    });
   
 </script>
   <!-- =========================================================================
@@ -3780,5 +3805,36 @@
       </div>
     </div>
   </div>
+
+<div id="modal-fiestas" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="titulo-fiestas">
+  <div class="relative w-full max-w-md bg-[#F9F1E6] text-[#1C1917] p-8 sm:p-10 border border-[#1C1917] shadow-2xl text-center">
+    <button id="btn-cerrar-fiestas" type="button" aria-label="Cerrar aviso" class="absolute top-3 right-3 w-9 h-9 flex items-center justify-center text-[#1C1917] hover:text-[#B5361D] text-xl font-bold transition-colors cursor-pointer">
+      ✕
+    </button>
+
+    <div class="mb-5">
+      <div class="font-montserrat font-black text-2xl tracking-tight text-[#B5361D] leading-none">MANCHA</div>
+      <div class="font-serif italic text-lg text-[#1C1917] -mt-1">Burritos</div>
+    </div>
+
+    <h2 id="titulo-fiestas" class="font-montserrat font-black text-2xl sm:text-3xl uppercase leading-tight tracking-tight text-[#1C1917] mb-3">
+      CERRAMOS<br>POR FIESTAS
+    </h2>
+
+    <p class="text-sm sm:text-base text-[#1C1917]/90 leading-snug mb-5">
+      Retomamos pedidos el 1/1<br>
+      para la entrega del viernes 8/1.
+    </p>
+
+    <div class="text-[#B5361D] text-xl tracking-widest mb-4" aria-hidden="true">✦</div>
+
+    <p class="font-serif italic text-lg text-[#B5361D] leading-snug mb-1">
+      Felices fiestas
+    </p>
+    <p class="text-xs sm:text-sm text-[#1C1917]/80 leading-snug">
+      Gracias por sumar burritos a tu mesa este año.
+    </p>
+  </div>
+</div>
 </body>
 </html>
